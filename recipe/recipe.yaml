@@ -13,7 +13,7 @@ source:
   sha256: eb3cfccf16d394956ab3f339115aa20b0c736ffbd279daf980a660deb70f985d
 
 build:
-  number: 0
+  number: 1
   script: |
     meson setup ${MESON_ARGS} \
         --prefix=$PREFIX \
